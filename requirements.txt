@@ -1,0 +1,3 @@
+# Système de calcul d'itinéraire - Réseau de bus
+# Python 3.8+ (stdlib uniquement pour Tkinter)
+# Aucune dépendance externe requise : Tkinter est inclus dans Python standard.

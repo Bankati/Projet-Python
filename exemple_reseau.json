@@ -1,0 +1,17 @@
+{
+  "stops": [
+    {"id": "G1", "name": "Gare Nord", "x": 0.2, "y": 0.5},
+    {"id": "P1", "name": "Place Centrale", "x": 0.5, "y": 0.3},
+    {"id": "U1", "name": "Université", "x": 0.8, "y": 0.5},
+    {"id": "H1", "name": "Hôpital", "x": 0.5, "y": 0.7},
+    {"id": "M1", "name": "Mairie", "x": 0.35, "y": 0.4}
+  ],
+  "connections": [
+    {"stop_a": "G1", "stop_b": "M1", "distance": 2.5, "duration_minutes": 5},
+    {"stop_a": "M1", "stop_b": "P1", "distance": 1.8, "duration_minutes": 4},
+    {"stop_a": "P1", "stop_b": "U1", "distance": 3.0, "duration_minutes": 7},
+    {"stop_a": "P1", "stop_b": "H1", "distance": 2.0, "duration_minutes": 5},
+    {"stop_a": "G1", "stop_b": "H1", "distance": 4.0, "duration_minutes": 10},
+    {"stop_a": "H1", "stop_b": "U1", "distance": 2.2, "duration_minutes": 6}
+  ]
+}
